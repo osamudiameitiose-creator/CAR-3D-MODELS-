@@ -1,0 +1,8 @@
+{
+  "name": "Cross Estate — 3D Luxury Vehicle Collection",
+  "description": "Photorealistic, dimensionally accurate 3D luxury fleet of 9 mansion garage vehicles plus Julian's Black Mercedes-Benz S-Class arrival vehicle, ready for interactive inspection and standalone GLB/GLTF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
